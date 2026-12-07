@@ -1,0 +1,23 @@
+{
+  "name": "medcontracts",
+  "version": "1.1.0",
+  "description": "Review healthcare contracts and offers for any clinician: flagged terms, pay benchmarks, offer comparisons, Ask MedContracts, Word redlines and optional licensed attorney review.",
+  "author": {
+    "name": "Cerin Labs, LLC",
+    "email": "medcontracts@cerin.ai"
+  },
+  "homepage": "https://medcontracts.ai",
+  "repository": "https://github.com/thenewbinary/medcontracts-plugin",
+  "license": "MIT",
+  "keywords": [
+    "contract review",
+    "employment contract",
+    "offer letter",
+    "healthcare",
+    "negotiation",
+    "compensation"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
