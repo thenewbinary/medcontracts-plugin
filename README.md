@@ -36,6 +36,9 @@ The connection uses OAuth, with no API key. The server is `https://medcontracts.
 |---|---|---|
 | `list_offers` | Lists your offers and where each review stands | No |
 | `get_review` | Says whether a review is done, and gives its summary and flagged terms | No |
+| `get_counter` | Gives the counter MedContracts drafted and the employer email | No |
+| `add_to_counter` | Adds a flagged term to your counter draft | Changes your counter draft only (nothing is sent) |
+| `keep_as_written` | Removes a flagged term from your counter draft | Changes your counter draft only (nothing is sent) |
 | `compare_offers` | Compares two to four offers, including Year 1 pay | No |
 | `get_pay_and_place` | Gives take-home pay, the market comparison and the place | No |
 | `ask_medcontracts` | Answers a question about your offers and contracts | Counts toward your daily questions |

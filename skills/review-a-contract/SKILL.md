@@ -25,6 +25,7 @@ or asks about an offer already in their MedContracts account. The user's own ins
       Don't check on it repeatedly; call `get_review` again when the user asks.
 3. **Answer from the review:**
    - `get_review` for whether the review is done, its summary and the flagged terms;
+   - `get_counter` for the drafted counter and employer email;
    - `get_pay_and_place` for take-home pay, the market and the place;
    - `compare_offers` for two to four offers side by side;
    - `ask_medcontracts` for anything else about the user's offers and contracts. Each question counts toward the
@@ -34,8 +35,9 @@ or asks about an offer already in their MedContracts account. The user's own ins
    arithmetic on what they return is fine, such as yearly hours from a shift schedule. For each flagged term you
    present, name the clause section it comes from, give its market figure and name the source, or say that it has
    none.
-4. **Redlines.** For a Word redline with tracked changes, call `get_redline_link` and share its links. They open for
-   the user signed in to MedContracts.
+4. **Counter and redlines.** Change the counter only when the user asks: call `add_to_counter` to add a flagged term
+   and `keep_as_written` to take one out. For a Word redline with tracked changes, call `get_redline_link` and share
+   its links. They open for the user signed in to MedContracts.
 5. **Credits and plans.** When a tool says the account's credits or plan don't cover an action, tell the user what the
    tool said and share the link it returned. Don't suggest buying anything. This connection can't show or change the
    user's plan, credits or prices: the user manages them in their MedContracts account on medcontracts.ai. When the
