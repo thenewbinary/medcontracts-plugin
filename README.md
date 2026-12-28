@@ -15,7 +15,7 @@ dentists, pharmacists and other clinicians. This plugin connects Grok Bot and Cu
 - **Ask MedContracts** anything about your offers and contracts.
 - **Get Word redlines** with tracked changes: the whole contract with MedContracts' suggested wording, and your
   counter on its own.
-- **Get an attorney's review, if you want one.** Check where an attorney review stands, read the attorney's cover memo, clause notes and call points, or request a review in the states MedContracts covers. A request uses an attorney review from your plan or a purchased review credit. MedContracts checks state coverage on medcontracts.ai before you pay.
+- **Get an attorney's review, if you want one.** Check where an attorney review stands, read the attorney's cover memo, clause notes and call points, or request a review in the states MedContracts covers. A request uses a purchased attorney review on the user's account. MedContracts checks state coverage on medcontracts.ai before you pay.
 
 Everything stays in your MedContracts account.
 
@@ -47,7 +47,7 @@ The connection uses OAuth, with no API key. The server is `https://medcontracts.
 | `confirm_review` | Starts the review you confirmed | Uses credits |
 | `get_redline_link` | Gives links to the Word redlines, which open when you're signed in | No |
 | `get_attorney_review` | Gives an attorney review's status and, once sent, the attorney's cover memo, clause notes and call points | No |
-| `request_attorney_review` | Requests an attorney review of a contract you confirmed, in covered states (takes the offer and, if the contract doesn't establish a state, a 2-letter state code) | Uses an attorney review from your plan or a purchased review credit, and sends the contract to an independent licensed attorney |
+| `request_attorney_review` | Requests an attorney review of a contract you confirmed, in covered states (takes the offer and, if the contract doesn't establish a state, a 2-letter state code) | Uses a purchased attorney review on the user's account, and sends the contract to an independent licensed attorney |
 
 ## What's in this repo
 
